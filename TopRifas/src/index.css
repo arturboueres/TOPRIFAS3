@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-green: #39FF14;
+  --color-neon-dim: #00CC00;
+  --color-bg-primary: #050505;
+  --color-bg-secondary: #0D0D0D;
+  --color-bg-card: #111111;
+  --color-text-primary: #F0F0F0;
+  --color-text-muted: #666666;
+}
+
+.neon-border {
+  border: 1px solid #39FF14;
+  box-shadow: 0 0 8px #39FF14, 0 0 20px rgba(57,255,20,0.2);
+}
+
+.neon-border-subtle {
+  border: 1px solid rgba(57,255,20,0.3);
+  box-shadow: 0 0 6px rgba(57,255,20,0.1);
+}
+
+.neon-border-hover:hover {
+  border: 1px solid #39FF14;
+  box-shadow: 0 0 12px #39FF14, 0 0 25px rgba(57,255,20,0.25);
+  transition: all 0.2s ease;
+}
+
+.neon-text {
+  color: #39FF14;
+  text-shadow: 0 0 8px rgba(57,255,20,0.8);
+}
+
+.neon-glow-btn {
+  background: #39FF14;
+  color: #000;
+  font-weight: 900;
+  box-shadow: 0 0 20px rgba(57,255,20,0.4), 0 0 40px rgba(57,255,20,0.15);
+  transition: all 0.2s ease;
+}
+.neon-glow-btn:hover {
+  box-shadow: 0 0 30px rgba(57,255,20,0.6), 0 0 60px rgba(57,255,20,0.25);
+  filter: brightness(1.1);
+}
+
+body {
+  background: #050505;
+  color: #F0F0F0;
+  font-family: 'Inter', sans-serif;
+}
